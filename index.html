@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>?? Emotion Resonator</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- PayPal SDK (sandbox client id for testing) -->
+  <script src="https://www.paypal.com/sdk/js?client-id=sb&currency=USD"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>?? Emotion Resonator</h1>
+
+    <div class="controls">
+      <select id="emotionSelect">
+        <option value="">-- Select Emotion --</option>
+      </select>
+      <button id="resonateBtn">Resonate</button>
+      <button id="playBtn" disabled>? Play</button>
+      <button id="stopBtn" disabled>? Stop</button>
+    </div>
+
+    <table id="emotionTable">
+      <thead>
+        <tr>
+          <th>Emotion</th>
+          <th>Frequency (Hz)</th>
+          <th>Chakra</th>
+          <th>Color</th>
+          <th>Insight</th>
+          <th>Mantra</th>
+          <th>Breathing Exercise</th>
+          <th>Sound Sample</th>
+          <th>Song ??</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="checkout">
+      <h2>Checkout ($10 per Emotion)</h2>
+      <div id="paypal-button-container"></div>
+      <button id="stripeBtn">?? Pay with Debit/Credit (Stripe)</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
